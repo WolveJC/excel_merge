@@ -1,0 +1,31 @@
+# Byte-compiled / caches de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Cachés de pruebas y herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales y salidas de prueba
+*.log
+*.tmp
+~$*.xls
+~$*.xlsx
+~$*.xlsm
